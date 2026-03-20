@@ -1,0 +1,20 @@
+{
+  "name": "scryfall-fetcher",
+  "version": "1.0.0",
+  "description": "A Node.js application to fetch MTG card data from the Scryfall API.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "nodemon index.js"
+  },
+  "keywords": [
+    "mtg",
+    "scryfall",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.8"
+  }
+}
